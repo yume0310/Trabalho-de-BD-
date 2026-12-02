@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Clientes - K-POP STORE</title>
+
+<link rel="stylesheet" href="style-kpop.css"></head>
+
+<body>
+
+    <header>
+        <h1>K-POP STORE ♡</h1>
+
+        <nav>
+            <a href="index-kpop.html">Início</a>
+            <a href="cadastro-kpop.html">Cadastro</a>
+            <a href="listagem-kpop.html">Clientes</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <h2>Clientes cadastrados</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nome</th>
+                    <th>E-mail</th>
+                    <th>Cidade</th>
+                    <th>Bias / Utt</th>
+                    <th>Grupo favorito</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                {% for cliente in clientes %}
+                <tr>
+                    <td>{{ cliente.id }}</td>
+                    <td>{{ cliente.nome }}</td>
+                    <td>{{ cliente.email }}</td>
+                    <td>{{ cliente.cidade }}</td>
+                    <td>{{ cliente.bias }}</td>
+                    <td>{{ cliente.grupo_favorito }}</td>
+                </tr>
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </main>
+
+</body>
+</html>
